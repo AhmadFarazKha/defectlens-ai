@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defectlens-ai"
+version = "1.0.0"
+description = "Industrial visual-inspection anomaly detection: patch-grid features, normal-only reference model, calibrated threshold, heatmap localisation (synthetic seeded data)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["numpy>=1.26", "Pillow>=10.0"]
+
+[project.scripts]
+defectlens = "defectlens.cli:main"
+
+[tool.setuptools]
+packages = ["defectlens"]
